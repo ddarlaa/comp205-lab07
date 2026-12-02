@@ -1,0 +1,43 @@
+{
+ "_comment": "PLACEHOLDER - replace with the model.json you export in Part A",
+ "features": [
+  "mag_mean",
+  "mag_std",
+  "mag_range",
+  "ax_mean",
+  "ay_mean",
+  "az_mean"
+ ],
+ "mean": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "scale": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "classes": [
+  "replace-me"
+ ],
+ "coef": [
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ ],
+ "intercept": [
+  0.0
+ ]
+}
