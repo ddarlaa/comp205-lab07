@@ -79,15 +79,19 @@ class LogisticModel {
 
   /// (x - mean) / scale, element by element.
   List<double> standardise(List<double> x) {
-    if (x.length != features.length) {
-      throw ArgumentError('Wrong number of features');
+    final n = features.length;
+
+    if (x.length != n) {
+      throw ArgumentError(
+        'Expected $n features, got ${x.length}',
+      );
     }
 
-    List<double> res = x;
-    for (int i = 0; i <= x.length;) {
-      res.add((x[i] - mean[i]) / scale[i]);
-    }
-    return res;
+    return List<double>.generate(
+      n,
+          (j) => (x[j] - mean[j]) / scale[j],
+      growable: false,
+    );
   }
 
   /// Softmax that does not overflow: subtract the largest logit before exp().
