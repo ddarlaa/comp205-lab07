@@ -48,7 +48,7 @@ double sampleStd(List<double> v) {
     sq += d * d;
   }
 
-  return sqrt(sq / (n - 1)); // именно n - 1, не n!
+  return sqrt(sq / (n - 1));
 }
 
 /// The 6 features of one window, in the order of [featureNames]:
